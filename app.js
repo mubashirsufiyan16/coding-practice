@@ -96,8 +96,8 @@
 //   }
 // }
 // console.log(secondLargest);
-const user=document.getElementById("name")
-const btn=document.querySelector("button")
+// const user=document.getElementById("name")
+// const btn=document.querySelector("button")
 
 // btn.addEventListener("click",()=>{
 //   console.log(user.value)
@@ -105,7 +105,21 @@ const btn=document.querySelector("button")
 // })
 // console.log(user.value);
 
-user.addEventListener("input",()=>{
-  console.clear()
-  console.log(user.value)
-})
+// user.addEventListener("input",()=>{
+//   console.clear()
+//   console.log(user.value)
+// })
+
+//normal object
+const person={
+  firstName:"Muhammad",
+  lastName:"Mubashir",
+  age:23
+}
+
+console.log(`First Name is ${person.firstName} and last name ${person.lastName} and age is ${person.age}`)
+
+// object destructuring
+const {firstName,lastName}=person
+
+console.log(`${firstName} and ${lastName}`)
